@@ -83,6 +83,7 @@ Jika pengguna belum menyebutkan salah satu hal berikut, tanyakan ringkas di awal
 ### Tahap 1 — Persiapan Struktur & GeoPackage
 - Pisahkan `01_Raw_Data` (read-only) dari `02_Working_Data/working.gpkg`. Hindari memecah output ke puluhan Shapefile (`.shp`).
 - Pastikan pengaturan proyek `Save paths = Relative`.
+- Sertakan `.vscode/extensions.json` (kompatibel Open VSX & VS Code, otomatis dibuat oleh [init_gis_project.sh](./scripts/init_gis_project.sh)) dengan ekstensi inti skrip Python/GIS/GEE (`ms-python.python`, `charliermarsh.ruff`, `detachhead.basedpyright`, `ms-toolsai.jupyter`, `EditorConfig.EditorConfig`).
 - **Verifikasi:** Semua data asli tetap utuh di `01_Raw_Data` dan proyek `.qgz` bebas path absolut yang rapuh.
 
 ### Tahap 2 — Standarisasi Sistem Koordinat (CRS)

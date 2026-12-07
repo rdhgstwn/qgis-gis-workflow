@@ -61,4 +61,23 @@ else
   echo "[KEPT] Existing $LOG_FILE untouched"
 fi
 
+mkdir -p "$PROJECT_DIR/.vscode"
+EXT_FILE="$PROJECT_DIR/.vscode/extensions.json"
+if [[ ! -f "$EXT_FILE" ]]; then
+  cat > "$EXT_FILE" <<'EOF'
+{
+  "recommendations": [
+    "ms-python.python",
+    "charliermarsh.ruff",
+    "detachhead.basedpyright",
+    "ms-toolsai.jupyter",
+    "EditorConfig.EditorConfig"
+  ]
+}
+EOF
+  echo "[CREATED] $EXT_FILE"
+else
+  echo "[KEPT] Existing $EXT_FILE untouched"
+fi
+
 echo "[READY] GIS project scaffolded at: $PROJECT_DIR (CRS: $CRS_CODE)"

@@ -17,7 +17,7 @@ qgis-gis-workflow/
 │   ├── layout-standards.md           # Print Layout presets (AMDAL/RTRW, Research, Executive, Field) & QGIS 4/PyQt6 tips
 │   └── webgis-handoff.md             # Static (GeoJSON/PMTiles) & Dynamic (PostGIS/MVT/MapLibre) handoff
 ├── scripts/
-│   ├── init_gis_project.sh           # Scaffolds the 5-folder GIS project structure + ANALYSIS_LOG.md
+│   ├── init_gis_project.sh           # Scaffolds the 5-folder GIS project structure, ANALYSIS_LOG.md, & .vscode/extensions.json
 │   ├── inspect_gpkg.py               # Zero-dependency CLI inspector for GeoPackage layers, CRS, & area sums
 │   └── audit_excel_outputs.py        # Automated QA validator for plain B&W Excel workbooks & formula integrity
 └── styles/
